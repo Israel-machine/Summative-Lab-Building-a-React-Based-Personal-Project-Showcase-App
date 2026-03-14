@@ -1,0 +1,146 @@
+{
+  "store_info": [
+    {
+      "id": "1",
+      "name": "Cawfee+",
+      "description": "Get the basics or discover something life changing!",
+      "phone_number": "1(800)-080-8008"
+    }
+  ],
+  "coffee": [
+    {
+      "id": "1",
+      "description": "Medium Roast, nutty flavor",
+      "name": "Vanilla bean",
+      "origin": "Columbia",
+      "price": 10
+    },
+    {
+      "id": "2",
+      "description": "light Roast, mild flavor",
+      "name": "House Blend",
+      "origin": "Vietnam",
+      "price": 12
+    },
+    {
+      "id": "3",
+      "description": "Medium Roast, nutty flavor",
+      "name": "Caramel",
+      "origin": "Columbia",
+      "price": 11
+    },
+    {
+      "id": "4",
+      "description": "Dark Roast, Rich flavor",
+      "name": "Lavander",
+      "origin": "Vietnam",
+      "price": 13
+    },
+    {
+      "id": "5",
+      "description": "Medium Roast, nutty flavor",
+      "name": "Vanilla Caramel",
+      "origin": "Columbia",
+      "price": 8
+    },
+    {
+      "id": "6",
+      "description": "light Roast, Rich flavor",
+      "name": "Winter Special",
+      "origin": "Vietnam",
+      "price": 9
+    },
+    {
+      "id": "7",
+      "description": "Medium Roast, mild flavor",
+      "name": "Mocha",
+      "origin": "Columbia",
+      "price": 10
+    },
+    {
+      "id": "8",
+      "description": "Dark Roast, Rich flavor",
+      "name": "BOOM",
+      "origin": "Vietnam",
+      "price": 12
+    },
+    {
+      "id": "9",
+      "description": "Medium Roast, mild flavor",
+      "name": "BOOM Mild",
+      "origin": "Mexico",
+      "price": 15
+    },
+    {
+      "id": "10",
+      "description": "Medium Roast, mild flavor",
+      "name": "Mint Mocha",
+      "origin": "Cuba",
+      "price": 11
+    },
+    {
+      "id": "4dd6",
+      "name": "Java",
+      "price": "23.00",
+      "origin": "Singapore",
+      "description": "Spicy Coffee"
+    },
+    {
+      "id": "94c8",
+      "name": "Java",
+      "price": "23.00",
+      "origin": "Singapore",
+      "description": "Spicy Coffee"
+    },
+    {
+      "id": "c7a5",
+      "name": "Mocha Delight",
+      "price": "55.00",
+      "origin": "United States",
+      "description": "Super Sweet and Chocolatey"
+    },
+    {
+      "id": "e0b5",
+      "name": "Something",
+      "price": "11.99",
+      "origin": "California",
+      "description": "Sleepy Coffee"
+    },
+    {
+      "id": "b5a3",
+      "name": "Karla",
+      "price": "23.00",
+      "origin": "United States",
+      "description": "Spicy Coffee"
+    },
+    {
+      "id": "1912",
+      "name": "Lavender latter",
+      "price": "5.00",
+      "origin": "United States",
+      "description": "hints of floral"
+    },
+    {
+      "id": "d3a0",
+      "name": "match",
+      "price": "8.00",
+      "origin": "japan",
+      "description": "leafy notes"
+    },
+    {
+      "id": "8108",
+      "name": "match",
+      "price": "8.00",
+      "origin": "japan",
+      "description": "leafy notes"
+    },
+    {
+      "id": "589c",
+      "name": "Matcha",
+      "price": "7.00",
+      "origin": "Japan",
+      "description": "leafy notes with honey"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
