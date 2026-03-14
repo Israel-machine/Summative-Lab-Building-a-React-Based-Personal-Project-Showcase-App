@@ -107,32 +107,11 @@
       "description": "Sleepy Coffee"
     },
     {
-      "id": "b5a3",
-      "name": "Karla",
-      "price": "23.00",
-      "origin": "United States",
-      "description": "Spicy Coffee"
-    },
-    {
       "id": "1912",
-      "name": "Lavender latter",
+      "name": "Lavender latte",
       "price": "5.00",
       "origin": "United States",
       "description": "hints of floral"
-    },
-    {
-      "id": "d3a0",
-      "name": "match",
-      "price": "8.00",
-      "origin": "japan",
-      "description": "leafy notes"
-    },
-    {
-      "id": "8108",
-      "name": "match",
-      "price": "8.00",
-      "origin": "japan",
-      "description": "leafy notes"
     },
     {
       "id": "589c",

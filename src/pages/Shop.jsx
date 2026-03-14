@@ -2,25 +2,11 @@ import NavBar from "../NavBar"
 import React, { useState, useEffect } from "react";
 import Search from "./Search"
 import ItemCards from "./ItemCards"
+import useCoffeeOptions from "../hooks/useCoffeeOptions";
 
 function Shop() {
-    const [coffeeOptions, setcoffeeOptions] = useState([]);
-    const [loading, setLoading] = useState(true);
-    const [search, setSearch] = useState(""); // sets default search term to ""
-
-    function renderCoffeeInfo() {
-        fetch("http://localhost:8000/coffee")
-            .then(res => res.json())
-            .then(data => { setcoffeeOptions(data); setLoading(false) })//always create a loading state to handle slow data updates.
-            .catch(error => console.log('Error fetching data:', error));
-    }
-
-    useEffect(() => {
-        renderCoffeeInfo();
-        // based on this array (dependency array)
-        // when empty, only runs on mount
-        // runs functions inside when things change in dependency array
-    }, []);
+    const { coffeeOptions, loading, deleteCoffeeOption, editCoffeeOption } = useCoffeeOptions()
+    const [search, setSearch] = useState(""); 
 
     const filteredCoffee = coffeeOptions.filter((coffeeOption) => {
         const hasCoffeeName = coffeeOption.name
@@ -31,8 +17,6 @@ function Shop() {
                 return coffeeOption
             }
         }
-
-        // return plant.name && plant.name.toLowerCase().includes(search.toLowerCase());
     })
 
 
@@ -51,6 +35,9 @@ function Shop() {
                             price={coffeeOption.price}
                             origin={coffeeOption.origin}
                             description={coffeeOption.description}
+                            deleteCoffeeOption={deleteCoffeeOption}
+                            coffeeId={coffeeOption.id}
+                            editCoffeeOption={editCoffeeOption}
                         />
                     ))}
                 </ul>

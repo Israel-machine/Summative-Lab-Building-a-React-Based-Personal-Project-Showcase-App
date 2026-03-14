@@ -9,18 +9,19 @@ function Admin() {
 
   function handleEntry(e) {
     e.preventDefault();
-    fetch("http://localhost:8000/coffee", {
-      method: 'POST',
-      headers: {
-        'Content-Type': 'application/json'
-      },
-      body: JSON.stringify({
-        name: coffeeName,
-        price: coffeePrice,
-        origin: coffeeOrigin,
-        description: coffeeDetails,
+    fetch("http://localhost:8000/coffee",
+      {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json'
+        },
+        body: JSON.stringify({
+          name: coffeeName,
+          price: coffeePrice,
+          origin: coffeeOrigin,
+          description: coffeeDetails,
+        })
       })
-    })
       .then(response => {
         if (response.ok) {
           return response.json();
