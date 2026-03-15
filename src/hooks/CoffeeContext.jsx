@@ -7,7 +7,7 @@ export const CoffeeOptionsProvider = ({ children }) => {
     const [loading, setLoading] = useState(true)
 
     function renderCoffeeInfo() {
-        fetch("http://localhost:8000/coffee")
+        fetch("http://localhost:3000/coffee")
             .then(res => res.json())
             .then(data => { setCoffeeOptions(data); setLoading(false) })
             .catch(error => console.log('Error fetching data:', error));
@@ -18,7 +18,7 @@ export const CoffeeOptionsProvider = ({ children }) => {
     }, []);
 
     function deleteCoffeeOption(coffeeId) {
-        fetch(`http://localhost:8000/coffee/${coffeeId}`, {
+        fetch(`http://localhost:3000/coffee/${coffeeId}`, {
             method: 'DELETE',
             headers: {
                 'Content-Type': 'application/json'
@@ -39,7 +39,7 @@ export const CoffeeOptionsProvider = ({ children }) => {
     }
 
     function editCoffeeOption(coffeeInfo, coffeeId) {
-        fetch(`http://localhost:8000/coffee/${coffeeId}`, {
+        fetch(`http://localhost:3000/coffee/${coffeeId}`, {
             method: 'PATCH',
             headers: {
                 'Content-Type': 'application/json'

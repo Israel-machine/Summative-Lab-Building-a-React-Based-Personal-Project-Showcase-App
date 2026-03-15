@@ -9,7 +9,7 @@ function Admin() {
 
   function handleEntry(e) {
     e.preventDefault();
-    fetch("http://localhost:8000/coffee",
+    fetch("http://localhost:3000/coffee",
       {
         method: 'POST',
         headers: {
