@@ -6,7 +6,7 @@ import useFetchStore from "../hooks/useFetchStoreInfo";
 
 vi.mock("../hooks/useFetchStoreInfo");
 
-describe("Home Integration Tests", () => {
+describe("Home Tests", () => {
   const mockStoreData = [
     {
       name: "Cawfee+",
